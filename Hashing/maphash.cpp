@@ -2,7 +2,7 @@
 #include<map>
 using namespace std;
 int main(){
-    //number of elements in array 
+    //number of elements in array  
     int n;
     cout<<"Hey!!how many elements you want to add in array? "<<endl;
     cin>>n;
